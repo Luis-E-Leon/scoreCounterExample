@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container">
+                <div class="team">
+                    <h3 class="title">HOME</h3>
+                        <p class="score-text" id="scoreOne">0</p>
+                        <div>
+                        <button class="button" onclick="add1PointHome()">+1</button>
+                        <button class="button" onclick="add2PointHome()">+2</button>
+                        <button class="button" onclick="add3PointHome()">+3</button>
+                        </div>
+                        <button class="newGame-button" onclick="newGame()">New Game</button>
+                </div>
+                <div class="team">
+                    <h3 class="title">GUEST</h3>
+                        <p class="score-text" id="scoreTwo">0</p>
+                        <button class="button" onclick="add1PointGuest()">+1</button>
+                        <button class="button" onclick="add2PointGuest()">+2</button>
+                        <button class="button" onclick="add3PointGuest()">+3</button>
+                </div>
+                
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>

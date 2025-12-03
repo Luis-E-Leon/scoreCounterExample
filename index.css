@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    background-color: #2E4076;
+    align-items: center;
+}
+.score-text{
+    font-family: 'VT323', monospace;
+    font-size: 5rem; 
+    color: red;
+    background-color: #070A12;
+    padding: 30px;
+    margin-top: 0px;
+    margin-bottom: 10px;
+    border-radius: 5%;
+      
+}
+.title{
+    color: aliceblue;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.team{
+    text-align: center;
+}
+.button{
+    padding: 6px;
+    margin: 4px;
+    background-color: #2E4076;
+    color: azure;
+    border-color: azure;
+    border-radius: 15%;
+}
+.newGame-button{
+    margin-top: 10px;
+    padding: 5px;
+    border-color: azure;
+    background-color: #2E4076;
+    color: azure;
+    
+}
